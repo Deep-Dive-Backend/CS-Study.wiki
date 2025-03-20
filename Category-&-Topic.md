@@ -162,15 +162,6 @@
     - Spring WebFlux와 Reactive Programming
     - Spring Data JPA와 연관관계 매핑
 
-## DevOps / CI/CD
-- CI/CD 개념과 도구
-    - CI/CD의 개념과 장점
-    - GitHub Actions와 Jenkins 활용
-
-- 컨테이너와 오케스트레이션
-    - Docker와 컨테이너 가상화
-    - Kubernetes와 컨테이너 오케스트레이션
-    - Prometheus와 Grafana를 이용한 모니터링
 
 - 객체지향 프로그래밍 (OOP)
     - 상속과 인터페이스의 차이점
@@ -203,6 +194,16 @@
 - Garbage Collection (GC)
     - Java의 GC 과정
     - GC 알고리즘의 종류와 특징
+
+## DevOps / CI/CD
+- CI/CD 개념과 도구
+    - CI/CD의 개념과 장점
+    - GitHub Actions와 Jenkins 활용
+
+- 컨테이너와 오케스트레이션
+    - Docker와 컨테이너 가상화
+    - Kubernetes와 컨테이너 오케스트레이션
+    - Prometheus와 Grafana를 이용한 모니터링
 
 ## Git & GitHub
 - Git 기본 개념
