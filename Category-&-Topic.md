@@ -143,3 +143,108 @@
     - Docker와 컨테이너 가상화
     - Kubernetes와 컨테이너 오케스트레이션
     - Prometheus와 Grafana를 이용한 모니터링
+
+
+
+***
+
+## Java & Spring Boot
+- 객체지향 프로그래밍 (OOP)
+    - 상속과 인터페이스의 차이점
+    - 자바에서 다중 상속이 불가능한 이유가 무엇인지
+    - 추상 클래스와 인터페이스의 차이점은 무엇이며, 각각을 언제 사용해야 하는지
+    - 부모 클래스의 메서드를 오버라이딩할 때 주의해야 할 점은 무엇인지
+- Spring Boot의 Service 계층
+    - @Service 어노테이션의 역할은 무엇인지
+    - Service 계층에서 트랜잭션을 관리하는 방법은 무엇인지
+    - 스프링에서 의존성 주입을 수행하는 방법에는 어떤 것이 있는지
+- DTO (Data Transfer Object)
+    - DTO와 Entity의 차이점은 무엇인지
+    - Lombok을 활용하여 DTO를 만들 때 @Getter, @Setter, @AllArgsConstructor, @NoArgsConstructor 등의 어노테이션을 사용하는 이유는 무엇인지
+    - DTO를 사용하지 않고 Entity를 그대로 반환할 경우 발생할 수 있는 문제점은 무엇인지
+- Controller에서 요청 처리
+    - @RequestParam과 @PathVariable의 차이점은 무엇인지
+    - @RequestParam을 사용할 때 기본값을 설정하는 방법
+    - @RequestParam을 이용해 여러 개의 값을 받을 수 있는지, 만약 가능하다면 어떻게 구현할 수 있는지
+    - @ModelAttribute와 @RequestParam의 차이점은 무엇인지
+    - Spring에서 GET 요청과 POST 요청에서 @RequestParam이 어떻게 동작하는지
+- @PutMapping 관련 개념
+    - @PutMapping과 @PostMapping의 차이점은 무엇인지
+    - @PutMapping을 사용할 때 요청 본문을 처리하는 방법은 무엇인지
+    - @RequestBody를 이용해 @PutMapping 요청에서 객체 바인딩을 수행하는 방법은 무엇인지
+    - PUT 요청을 처리할 때 보안적인 측면에서 고려해야 할 사항은 무엇인지
+- 스프링의 핵심 개념
+    - DAO, DTO, VO, Entity, BO의 차이점은 무엇인지
+    - AOP란 무엇이며, 어떤 경우에 사용되는지
+    - @Bean, @Configuration, @Component의 역할과 차이점
+- Garbage Collection (GC)
+    - Java의 GC 과정
+    - GC 알고리즘의 종류와 특징
+
+## Database & SQL
+- 데이터베이스 기본 개념
+    - 데이터베이스와 파일 시스템의 차이점은 무엇인지
+    - 데이터베이스 풀(Connection Pool)이란 무엇인지, 어떤 이점이 있는지
+    - 키(Key)의 개념 및 종류(Primary Key, Foreign Key, Unique Key 등)는 무엇인지
+    - 인덱스(Index)의 개념과 성능 최적화에 미치는 영향은 무엇인지
+    - 객체 관계 매핑(ORM)이란 무엇인지, 이를 사용하는 이유는 무엇인지
+- 데이터베이스 이상현상과 정규화
+    - 이상현상이란 무엇인지, 이를 방지하는 방법은 무엇인지
+    - 정규화의 목적과 주요 정규형은 무엇인지
+- 트랜잭션과 RDBMS vs NoSQL
+    - 트랜잭션이란 무엇인지, ACID 속성은 무엇인지
+    - RDBMS와 NoSQL의 차이점은 무엇인지
+- 고급 데이터베이스 개념
+    - 데이터베이스 리플리케이션이란 무엇인지, 어떤 장점이 있는지
+    - 데이터 파티셔닝이란 무엇인지, 어떤 방식이 있는지
+    - 옵티마이저의 역할은 무엇인지
+    - 데이터 무결성 제약 조건에는 어떤 것들이 있는지
+
+## Git & GitHub
+- Git 기본 개념
+    - Git과 GitHub의 차이점은 무엇인지
+    - Git에서 Staging Area는 어떤 역할을 하는지
+    - Git과 SVN의 차이점은 무엇인지
+- Git 명령어 및 기능
+    - Merge와 Pull Rebase의 차이점은 무엇인지
+    - git stash란 무엇인지, 언제 사용하는지
+    - git cherry-pick의 개념과 사용 사례는 무엇인지
+
+## 디자인 패턴 
+- 싱글톤 패턴
+    - 자바의 싱글톤과 스프링의 싱글톤의 차이점은 무엇인지
+    - 싱글톤 패턴의 장단점은 무엇인지
+    - 싱글톤 패턴을 사용할 때 발생할 수 있는 동시성 문제는 무엇인지, 이를 해결하는 방법은 무엇인지
+
+## 개발 방법론
+- TDD (Test-Driven Development)
+    - TDD(Test-Driven Development)란 무엇인지, 어떤 장점이 있는지
+- DDD (Domain-Driven Design)
+    - DDD(Domain-Driven Design)의 개념과 핵심 원칙은 무엇인지
+- 애자일 개발 방법론
+    - 애자일의 핵심 원칙과 장점은 무엇인지
+    - 애자일과 스크럼의 차이점은 무엇인지
+    - 스크럼에서 스프린트란 무엇인지
+
+## 알고리즘 & 자료구조
+- 알고리즘
+    - 시간 복잡도와 Big-O 표기법은 무엇인지
+    - Prim 알고리즘을 이용한 최소 신장 트리(MST) 생성 방법은 무엇인지
+    - Greedy 알고리즘의 개념과 예제는 무엇인지
+    - 대표적인 정렬 알고리즘의 종류와 각각의 개념은 무엇인지
+- 자료구조
+    - 힙의 개념과 활용 사례는 무엇인지
+    - 해시의 개념과 충돌 해결 방법은 무엇인지
+    - B-Tree와 B+Tree의 차이점은 무엇인지
+
+## 컴퓨터 구조 & 운영체제
+- 컴퓨터 구조
+    - 2의 보수란 무엇인지
+    - 패리티 비트와 해밍 코드의 개념은 무엇인지
+    - 고정 소수점과 부동 소수점의 차이점은 무엇인지
+- 운영체제
+    - 프로세스와 스레드의 차이점은 무엇인지
+    - 교착 상태의 조건과 해결 방법은 무엇인지
+    - TCP와 UDP의 차이점은 무엇인지
+    - 가상 메모리란 무엇인지
+    - 세마포어의 개념과 활용 방법은 무엇인지
